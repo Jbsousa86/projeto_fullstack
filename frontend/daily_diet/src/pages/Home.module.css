@@ -1,0 +1,32 @@
+.container {
+    max-width: 70rem;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.newMealContainer {
+    margin-top: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.newMealContainer span {
+    font-size: 1rem;
+    color: var(--gray-100);
+}
+
+.mealsList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.dateHeader {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--gray-100);
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}

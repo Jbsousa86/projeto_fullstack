@@ -1,0 +1,56 @@
+.container {
+    background-color: var(--gray-600);
+    border-radius: 8px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+}
+
+.green {
+    background-color: var(--green-light);
+}
+
+.red {
+    background-color: var(--red-light);
+}
+
+.header {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+}
+
+.iconGreen {
+    color: var(--green-dark);
+}
+
+.iconRed {
+    color: var(--red-dark);
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.content strong {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--gray-100);
+}
+
+.content span {
+    font-size: 0.875rem;
+    color: var(--gray-200);
+    text-align: center;
+}
+
+.small {
+    padding: 1rem;
+}

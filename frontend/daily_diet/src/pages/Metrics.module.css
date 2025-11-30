@@ -1,0 +1,88 @@
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--gray-500);
+}
+
+.header {
+    padding: 2rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding-bottom: 4rem;
+}
+
+.greenHeader {
+    background-color: var(--green-light);
+}
+
+.redHeader {
+    background-color: var(--red-light);
+}
+
+.backButton {
+    position: absolute;
+    left: 1.5rem;
+    top: 2rem;
+    background: transparent;
+    border: 0;
+}
+
+.greenText {
+    color: var(--green-dark);
+}
+
+.redText {
+    color: var(--red-dark);
+}
+
+.headerContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.headerContent h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--gray-100);
+}
+
+.headerContent p {
+    font-size: 0.875rem;
+    color: var(--gray-200);
+}
+
+.content {
+    flex: 1;
+    background-color: var(--gray-700);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    padding: 2.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    margin-top: -2rem;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.title {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--gray-100);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.row {
+    display: flex;
+    gap: 0.75rem;
+}

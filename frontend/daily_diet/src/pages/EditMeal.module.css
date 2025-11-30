@@ -1,0 +1,106 @@
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--gray-500);
+}
+
+.header {
+    padding: 2rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.backButton {
+    position: absolute;
+    left: 1.5rem;
+    background: transparent;
+    border: 0;
+    color: var(--gray-200);
+}
+
+.title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--gray-100);
+}
+
+.form {
+    flex: 1;
+    background-color: var(--gray-700);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    padding: 2.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.row {
+    display: flex;
+    gap: 1.25rem;
+}
+
+.dietSection {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.dietSection label {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--gray-200);
+}
+
+.dietButtons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.dietButton {
+    flex: 1;
+    padding: 1rem;
+    border-radius: 6px;
+    background-color: var(--gray-600);
+    border: 1px solid transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-weight: 700;
+    font-size: 0.875rem;
+    color: var(--gray-100);
+}
+
+.greenDot,
+.redDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.greenDot {
+    background-color: var(--green-dark);
+}
+
+.redDot {
+    background-color: var(--red-dark);
+}
+
+.activeGreen {
+    background-color: var(--green-light);
+    border-color: var(--green-dark);
+}
+
+.activeRed {
+    background-color: var(--red-light);
+    border-color: var(--red-dark);
+}
+
+.footer {
+    margin-top: auto;
+}

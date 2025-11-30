@@ -1,0 +1,100 @@
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--gray-500);
+}
+
+.header {
+    padding: 2rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding-bottom: 4rem;
+}
+
+.greenHeader {
+    background-color: var(--green-light);
+}
+
+.redHeader {
+    background-color: var(--red-light);
+}
+
+.backButton {
+    position: absolute;
+    left: 1.5rem;
+    top: 2rem;
+    background: transparent;
+    border: 0;
+    color: var(--gray-200);
+}
+
+.title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--gray-100);
+}
+
+.content {
+    flex: 1;
+    background-color: var(--gray-700);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    padding: 2.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    margin-top: -2rem;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.info h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--gray-100);
+    margin-bottom: 0.5rem;
+}
+
+.info p {
+    font-size: 1rem;
+    color: var(--gray-200);
+}
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background-color: var(--gray-600);
+    border-radius: 1000px;
+    width: fit-content;
+}
+
+.greenDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--green-dark);
+}
+
+.redDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--red-dark);
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: auto;
+}

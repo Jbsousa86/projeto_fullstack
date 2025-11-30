@@ -1,0 +1,25 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    width: 100%;
+}
+
+.label {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--gray-200);
+}
+
+.input {
+    padding: 0.875rem;
+    border-radius: 6px;
+    border: 1px solid var(--gray-500);
+    color: var(--gray-100);
+    background: var(--white);
+}
+
+.input:focus {
+    outline: 0;
+    border-color: var(--gray-300);
+}
